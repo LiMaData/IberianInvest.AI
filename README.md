@@ -322,9 +322,9 @@ MIT License - see [LICENSE](LICENSE) for details
 
 ## 📧 Contact
 
-**Project Maintainer**: [Your Name]  
-**Email**: your.email@example.com  
-**LinkedIn**: [Your LinkedIn]
+**Project Maintainer**: Li Ma 
+**Email**: imagenes.bcn2017@gmail.com
+**LinkedIn**: https://www.linkedin.com/in/mali-datascience/
 
 ---
 
